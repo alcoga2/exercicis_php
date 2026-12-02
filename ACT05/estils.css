@@ -1,0 +1,100 @@
+/* ==========================================================
+   estils.css - Hoja de estilos compartida por todas las páginas
+   Una sola hoja para todo: si cambio un color aquí, cambia en
+   todas las páginas a la vez.
+   ========================================================== */
+
+/* Reglas generales: fuente y colores base */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* El contenido principal queda centrado y con un ancho máximo */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+}
+
+/* Cabecera de la tienda (la pinta la función capcalera()) */
+header {
+    background: #0b3d6b;
+    color: #fff;
+    padding: 1.5rem;
+    text-align: center;
+}
+header h1 { margin: 0; }
+header .subtitol { margin: 0.3rem 0 0; opacity: 0.85; }
+
+/* Pie de página (lo pinta la función peu()) */
+footer {
+    background: #222;
+    color: #ddd;
+    text-align: center;
+    padding: 0.8rem;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+footer p { margin: 0; }
+
+h2 {
+    color: #0b3d6b;
+    border-bottom: 3px solid #f0b429;
+    padding-bottom: 0.3rem;
+}
+
+/* La graella: columnas que se adaptan al ancho de la pantalla */
+.graella {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+/* Cada tarjeta de producto */
+.targeta {
+    background: #fff;
+    border: 1px solid #d9dee3;
+    border-left: 6px solid #2e7d32;   /* el color de la izquierda indica el estado */
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+}
+.targeta h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+.targeta p { margin: 0.2rem 0; }
+.targeta .categoria { color: #666; font-size: 0.85rem; text-transform: uppercase; }
+.targeta .preu { font-weight: bold; }
+
+/* Colores según el estado del stock (la clase la decide el PHP) */
+.targeta.disponible { border-left-color: #2e7d32; }
+.targeta.ultimes    { border-left-color: #ef6c00; }
+.targeta.esgotat    { border-left-color: #c62828; opacity: 0.7; }
+
+.estat { font-weight: bold; }
+.disponible .estat { color: #2e7d32; }
+.ultimes .estat    { color: #ef6c00; }
+.esgotat .estat    { color: #c62828; }
+
+/* Mensajes: aviso (amarillo), error (rojo) y resultado (azul) */
+.avis, .error, .resultat {
+    padding: 0.7rem 1rem;
+    border-radius: 4px;
+    margin: 0.8rem 0;
+}
+.avis      { background: #fff8e1; border-left: 4px solid #f0b429; }
+.error     { background: #fdecea; border-left: 4px solid #c62828; }
+.resultat  { background: #e8f1fa; border-left: 4px solid #0b3d6b; }
+
+/* Para mostrar fragmentos de código o valores */
+code {
+    background: #e9edf1;
+    padding: 0.1rem 0.35rem;
+    border-radius: 3px;
+}
+
+/* Lista del resumen del catálogo */
+ul.resum { list-style: none; padding: 0; }
+ul.resum li { padding: 0.3rem 0; border-bottom: 1px solid #dde2e7; }

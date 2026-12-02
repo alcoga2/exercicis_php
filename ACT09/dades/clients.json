@@ -1,0 +1,32 @@
+[
+    {
+        "nom": "Alvaro",
+        "cognoms": "Contreras",
+        "naixement": "2004-02-20",
+        "telefon": "123456789",
+        "correu": "alvaro@gmail.com",
+        "usuari": "Alvaro",
+        "carrer": "C\/ Santiago Segura, 24",
+        "poblacio": "Sabadell",
+        "cp": "08207",
+        "tipus": "gamer",
+        "origen": "",
+        "butlleti": "No",
+        "condicions": "Si"
+    },
+    {
+        "nom": "Dani",
+        "cognoms": "García",
+        "naixement": "2004-02-20",
+        "telefon": "123456789",
+        "correu": "dani@gmail.com",
+        "usuari": "Dani",
+        "carrer": "C\/ Santiago Segura, 15",
+        "poblacio": "Sabadell",
+        "cp": "08207",
+        "tipus": "gamer",
+        "origen": "xarxes",
+        "butlleti": "No",
+        "condicions": "Si"
+    }
+]

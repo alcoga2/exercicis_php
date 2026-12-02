@@ -1,0 +1,89 @@
+/* Estils compartits pel formulari i les pàgines de resultat de l'activitat. */
+/* Cos de la pàgina: tipografia, fons i espai al voltant del contingut. */
+body {
+    font-family: Arial, sans-serif;
+    background: #EEF2F3;
+    margin: 0;
+    padding: 1rem;
+}
+
+/* Formulari i resultat: amplada màxima i centrat */
+form, .resultat {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+/* Cada fieldset separat dels altres */
+fieldset {
+    margin-bottom: 1.5rem;
+    border: 1px solid #BBBBBB;
+    border-radius: 6px;
+}
+
+/* Les etiquetes a sobre del camp, cadascuna a la seva línia */
+label {
+    display: block;
+    margin-top: .8rem;
+    font-weight: bold;
+}
+
+/* Les opcions de radio i checkbox no van en negreta */
+label.linia {
+    font-weight: normal;
+}
+
+/* Tots els camps amb la mateixa amplada */
+input[type="text"], input[type="email"], input[type="password"],
+input[type="date"], input[type="tel"], select {
+    width: 100%;
+    padding: .5rem;
+    box-sizing: border-box;
+}
+
+/* Botó d'enviar: color de fons */
+button {
+    background: #1F7A8C;
+    color: #FFFFFF;
+    border: none;
+    padding: .7rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* El botó canvia en passar-hi el ratolí */
+button:hover {
+    background: #145766;
+}
+
+/* Taula del resum */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Capçalera amb color de fons */
+th {
+    background: #1F7A8C;
+    color: #FFFFFF;
+    text-align: left;
+    padding: .5rem;
+}
+
+/* Espai interior de les cel·les de dades de la taula. */
+td {
+    padding: .5rem;
+}
+
+/* Files alternes d'un altre color */
+tr:nth-child(even) td {
+    background: #F4F7F7;
+}
+
+/* Llista d'errors en vermell */
+.errors {
+    color: #B00020;
+}
